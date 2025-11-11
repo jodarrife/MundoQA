@@ -1,0 +1,42 @@
+Comando Configurar Git
+git config --global user.name "Jorge Rincones"
+git config --global user.email "jodarrife12@gmail.com"
+Comandos básicos de Git
+Comando	Descripción	Ejemplo / Uso práctico
+git init	Crea un nuevo repositorio Git en la carpeta actual.	git init → inicializa el control de versiones de tu proyecto.
+git clone <URL>	Descarga (clona) un repositorio remoto de GitHub a tu PC.	git clone https://github.com/usuario/proyecto.git
+git status	Muestra los archivos modificados, nuevos o eliminados.	Te ayuda a saber qué ha cambiado antes de guardar una versión.
+git add <archivo>	Añade un archivo al “área de preparación” (staging area).	git add script_pruebas.py
+git add .	Añade todos los archivos modificados del proyecto.	git add . (muy usado antes de hacer commit)
+git commit -m "mensaje"	Guarda una versión con una descripción del cambio.	git commit -m "Agregadas pruebas de login"
+git log	Muestra el historial de commits.	Puedes revisar qué cambios se hicieron y cuándo.
+git diff	Muestra las diferencias entre la versión actual y la anterior.	Útil para ver qué líneas cambiaste.
+git reset	Quita archivos del área de preparación o deshace commits.	git reset archivo.txt o git reset --hard HEAD~1
+git rm <archivo>	Elimina un archivo del repositorio.	git rm archivo_viejo.txt
+🌿 Comandos para trabajar con ramas (branches)
+Comando	Descripción	Ejemplo / Uso práctico
+git branch	Muestra las ramas existentes.	Saber en qué rama estás trabajando.
+git branch <nombre>	Crea una nueva rama.	git branch pruebas_login
+git checkout <nombre>	Cambia a otra rama.	git checkout pruebas_login
+git checkout -b <nombre>	Crea y cambia a una nueva rama en un paso.	git checkout -b pruebas_registro
+git merge <rama>	Fusiona otra rama con la actual.	git merge pruebas_registro para integrar cambios.
+git branch -d <nombre>	Elimina una rama.	git branch -d pruebas_antiguas
+☁️ Comandos para trabajar con GitHub (repositorio remoto)
+Comando	Descripción	Ejemplo / Uso práctico
+git remote add origin <URL>	Conecta tu repositorio local con uno en GitHub.	git remote add origin https://github.com/usuario/proyecto.git
+git push -u origin main	Envía los commits locales a GitHub (rama principal).	Sube tu proyecto por primera vez.
+git push	Sube tus cambios al repositorio remoto.	Cada vez que hagas nuevos commits.
+git pull	Descarga y actualiza tu proyecto con los cambios del remoto.	Útil antes de empezar a trabajar para tener la última versión.
+git fetch	Descarga los cambios, pero sin fusionarlos.	git fetch y luego decides si los integras.
+🔍 Comandos útiles para revisión o QA
+Comando	Descripción	Ejemplo / Uso práctico
+git show <commit>	Muestra los detalles de un commit específico.	Ver qué se cambió en cierta versión.
+git blame <archivo>	Muestra quién modificó cada línea de un archivo.	Muy útil para auditar cambios en scripts de prueba.
+git revert <commit>	Deshace un commit sin borrar el historial.	Revertir un cambio que generó un error.
+---------------------------------------------------------------------------------
+Comando ssl
+ls Lista las carpetas que se tienen donde estas
+pwd saber sonde nos encontramos
+cd para moverse por las carpetas o directorios
+mkdir crear directorios 
+ls -a mostrara todo los archivos hasta los ocultos
