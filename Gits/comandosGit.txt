@@ -40,3 +40,4 @@ pwd saber sonde nos encontramos
 cd para moverse por las carpetas o directorios
 mkdir crear directorios 
 ls -a mostrara todo los archivos hasta los ocultos
+.
